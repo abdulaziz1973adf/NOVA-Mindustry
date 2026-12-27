@@ -1,0 +1,9 @@
+
+{
+  "type": "item",
+  "name": "Nova Shard",
+  "description": "A rare industrial mineral.",
+  "color": "39b9c9",
+  "cost": 1.0,
+  "health": 15
+}
